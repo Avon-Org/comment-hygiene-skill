@@ -1,0 +1,4 @@
+interface:
+  display_name: "Comment Hygiene"
+  short_description: "Cut comment slop, preserve the why"
+  default_prompt: "Use $comment-hygiene to curate comments in this diff without changing executable code."
